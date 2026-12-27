@@ -35,6 +35,18 @@ Each folder contains:
 
 ## 🗂️ Portfolio Highlights
 
+
+### ICABR 2027 Conference Infographic
+
+[![ICABR 2027 Infographic](ICABR2027_Infographic/ICABR_LinkedIn_Infographic.png)](ICABR2027_Infographic)
+
+> An institutional data storytelling project combining geospatial
+> analysis, statistical visualization and data cleaning to communicate
+> the global reach of an international scientific conference.
+
+---
+
+
 ### ICABR 2026 Budget Tool App
 [![ICABR2026_Budget_Tool](ICABR2026_Budget_Tool/ICABR0.png)](ICABR2026_Budget_Tool)
 > *An interactive R Shiny application that models income, fixed and variable costs, and scenario outcomes to support transparent and flexible budget planning for the ICABR 2026 conference.*
