@@ -22,7 +22,7 @@ library(stringr)
 # 2. READ DATA
 # ============================================================
 
-input_file <- "C:/Users/diego/Desktop/data.xlsx"
+input_file <- "data.xlsx"
 
 df <- read_excel(input_file)
 
